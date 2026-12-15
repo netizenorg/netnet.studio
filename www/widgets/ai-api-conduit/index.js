@@ -802,7 +802,7 @@ ${h.history}    { role: 'user', content: ${h.input} }
   // follow up questions (in the last bubble of a reply)
 
   followUpHTML () {
-    return '<br><input name="llm-follow-up" style="width:350px" placeholder="reply to the LLM">'
+    return '<input name="llm-follow-up" style="display:block; width:350px; margin-top:10px" placeholder="reply to the LLM">'
   }
 
   setupFollowUp (convo) {
